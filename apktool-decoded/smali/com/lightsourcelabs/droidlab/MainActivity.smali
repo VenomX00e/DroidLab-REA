@@ -1161,10 +1161,6 @@
 
     move-result-object v13
 
-    const-string v9, "is_trial_expired"
-
-    invoke-interface {v13, v9, v15}, Landroid/content/SharedPreferences$Editor;->putBoolean(Ljava/lang/String;Z)Landroid/content/SharedPreferences$Editor;
-
     const-string v9, "trial_start_time"
 
     invoke-interface {v13, v9, v11, v12}, Landroid/content/SharedPreferences$Editor;->putLong(Ljava/lang/String;J)Landroid/content/SharedPreferences$Editor;
@@ -2209,10 +2205,6 @@
     const/4 v12, 0x1
 
     invoke-interface {v0, v4, v12}, Landroid/content/SharedPreferences$Editor;->putBoolean(Ljava/lang/String;Z)Landroid/content/SharedPreferences$Editor;
-
-    const-string v4, "is_trial_expired"
-
-    invoke-interface {v0, v4, v13}, Landroid/content/SharedPreferences$Editor;->putBoolean(Ljava/lang/String;Z)Landroid/content/SharedPreferences$Editor;
 
     const-string v4, "trial_start_time"
 
@@ -16382,67 +16374,8 @@
 
     if-eqz p1, :cond_7
 
-    const-string v0, "trial_expired_trigger"
-
     const/4 v1, 0x0
 
-    invoke-virtual {p1, v0, v1}, Landroid/content/Intent;->getBooleanExtra(Ljava/lang/String;Z)Z
-
-    move-result v0
-
-    const-wide/16 v2, 0x3e8
-
-    if-eqz v0, :cond_0
-
-    const-string v0, "blocked_feature"
-
-    invoke-virtual {p1, v0}, Landroid/content/Intent;->getStringExtra(Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v4
-
-    const-string v5, "blocked_action"
-
-    invoke-virtual {p1, v5}, Landroid/content/Intent;->getStringExtra(Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v6
-
-    const-string v7, "droidlab_prefs"
-
-    invoke-virtual {p0, v7, v1}, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
-
-    move-result-object v7
-
-    invoke-interface {v7}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
-
-    move-result-object v7
-
-    const-string v8, "show_trial_expired_dialog"
-
-    invoke-interface {v7, v8}, Landroid/content/SharedPreferences$Editor;->remove(Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
-
-    invoke-interface {v7, v0}, Landroid/content/SharedPreferences$Editor;->remove(Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
-
-    invoke-interface {v7, v5}, Landroid/content/SharedPreferences$Editor;->remove(Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
-
-    invoke-interface {v7}, Landroid/content/SharedPreferences$Editor;->apply()V
-
-    new-instance v0, Landroid/os/Handler;
-
-    invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
-
-    move-result-object v5
-
-    invoke-direct {v0, v5}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
-
-    new-instance v5, LC2/F;
-
-    const/4 v7, 0x1
-
-    invoke-direct {v5, p0, v4, v6, v7}, LC2/F;-><init>(Lcom/lightsourcelabs/droidlab/MainActivity;Ljava/lang/String;Ljava/lang/String;I)V
-
-    invoke-virtual {v0, v5, v2, v3}, Landroid/os/Handler;->postDelayed(Ljava/lang/Runnable;J)Z
-
-    :cond_0
     const-string v0, "open_feature"
 
     invoke-virtual {p1, v0}, Landroid/content/Intent;->hasExtra(Ljava/lang/String;)Z

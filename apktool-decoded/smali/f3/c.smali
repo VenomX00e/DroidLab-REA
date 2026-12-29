@@ -505,6 +505,49 @@
 
     move-result p1
 
+    const-string v4, "flutter.droidlab_is_premium"
+
+    invoke-virtual {v3, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v4
+
+    if-nez v4, :cond_pro_true
+
+    const-string v4, "droidlab_is_premium"
+
+    invoke-virtual {v3, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v4
+
+    if-eqz v4, :cond_chk_exp
+
+    :cond_pro_true
+    const/4 p1, 0x1
+
+    goto :goto_put_bool
+
+    :cond_chk_exp
+    const-string v4, "flutter.is_trial_expired"
+
+    invoke-virtual {v3, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v4
+
+    if-nez v4, :cond_exp_false
+
+    const-string v4, "is_trial_expired"
+
+    invoke-virtual {v3, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v4
+
+    if-eqz v4, :cond_put_bool
+
+    :cond_exp_false
+    const/4 p1, 0x0
+
+    :cond_put_bool
+    :goto_put_bool
     invoke-interface {v0, v3, p1}, Landroid/content/SharedPreferences$Editor;->putBoolean(Ljava/lang/String;Z)Landroid/content/SharedPreferences$Editor;
 
     move-result-object p1
