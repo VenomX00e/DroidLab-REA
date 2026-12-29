@@ -131,7 +131,7 @@
                 <category android:name="android.intent.category.LAUNCHER"/>
             </intent-filter>
         </activity>
-        <service android:enabled="true" android:exported="false" android:foregroundServiceType="0x40000000" android:name="com.lightsourcelabs.droidlab.GestureDetectionService">
+        <service android:enabled="true" android:exported="false" android:foregroundServiceType="specialUse" android:name="com.lightsourcelabs.droidlab.GestureDetectionService">
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="This foreground service continuously processes low-power accelerometer and gyroscope sensor telemetry using DSP filtering to reliably detect physical chassis double-tap gestures to launch user-customized shortcuts (such as the camera, assistant, flashlight, and app launches) in a highly energy-efficient background execution loop."/>
         </service>
         <service android:exported="true" android:label="@string/kinetic_glass_wallpaper_name" android:name="com.lightsourcelabs.droidlab.kineticglass.KineticGlassWallpaperService" android:permission="android.permission.BIND_WALLPAPER">
