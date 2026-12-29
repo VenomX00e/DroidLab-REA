@@ -1,6 +1,5 @@
 package p035H;
 
-import java.lang.reflect.InvocationTargetException;
 import java.util.concurrent.CancellationException;
 import p029F3.AbstractC0624y;
 import p029F3.C0601l0;
@@ -28,7 +27,7 @@ public final class C0696W implements InterfaceC0664F0 {
 
     @Override // p035H.InterfaceC0664F0
     /* JADX INFO: renamed from: a */
-    public final void mo1255a() throws IllegalAccessException, InvocationTargetException {
+    public final void mo1255a() {
         C0601l0 c0601l0 = this.f2892k;
         if (c0601l0 != null) {
             CancellationException cancellationException = new CancellationException("Old job was still running!");
@@ -40,7 +39,7 @@ public final class C0696W implements InterfaceC0664F0 {
 
     @Override // p035H.InterfaceC0664F0
     /* JADX INFO: renamed from: b */
-    public final void mo1256b() throws IllegalAccessException, InvocationTargetException {
+    public final void mo1256b() {
         C0601l0 c0601l0 = this.f2892k;
         if (c0601l0 != null) {
             c0601l0.mo1137A(new C0700Y());
@@ -50,7 +49,7 @@ public final class C0696W implements InterfaceC0664F0 {
 
     @Override // p035H.InterfaceC0664F0
     /* JADX INFO: renamed from: c */
-    public final void mo1257c() throws IllegalAccessException, InvocationTargetException {
+    public final void mo1257c() {
         C0601l0 c0601l0 = this.f2892k;
         if (c0601l0 != null) {
             c0601l0.mo1137A(new C0700Y());

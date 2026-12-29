@@ -7,7 +7,6 @@ import android.os.CancellationSignal;
 import android.view.ScrollCaptureCallback;
 import android.view.ScrollCaptureSession;
 import io.flutter.plugin.platform.AbstractC2283o;
-import java.lang.reflect.InvocationTargetException;
 import java.util.function.Consumer;
 import p005B.AbstractC0025a;
 import p011C0.C0058e;
@@ -224,7 +223,7 @@ public final class ScrollCaptureCallbackC3191f implements ScrollCaptureCallback 
         c0601l0M1215r.mo1116m(new C0058e(29, cancellationSignal));
         cancellationSignal.setOnCancelListener(new CancellationSignal.OnCancelListener() { // from class: v0.g
             @Override // android.os.CancellationSignal.OnCancelListener
-            public final void onCancel() throws IllegalAccessException, InvocationTargetException {
+            public final void onCancel() {
                 c0601l0M1215r.mo1112a(null);
             }
         });

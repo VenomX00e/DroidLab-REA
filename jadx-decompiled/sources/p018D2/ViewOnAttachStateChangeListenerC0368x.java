@@ -5,7 +5,6 @@ import android.view.ViewParent;
 import android.view.ViewTreeObserver;
 import android.view.accessibility.AccessibilityManager;
 import com.lightsourcelabs.droidlab.R;
-import java.lang.reflect.InvocationTargetException;
 import java.util.Iterator;
 import p019D3.AbstractC0387h;
 import p029F3.C0601l0;
@@ -66,7 +65,7 @@ public final class ViewOnAttachStateChangeListenerC0368x implements View.OnAttac
     }
 
     @Override // android.view.View.OnAttachStateChangeListener
-    public final void onViewDetachedFromWindow(View view) throws IllegalAccessException, InvocationTargetException {
+    public final void onViewDetachedFromWindow(View view) {
         boolean z4;
         switch (this.f1838i) {
             case 0:

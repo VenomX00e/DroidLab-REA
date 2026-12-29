@@ -109,7 +109,7 @@ public final class C2457N {
         }
         LayerDrawable layerDrawable = null;
         if (this.f8533e != null && i4 == R.drawable.abc_cab_background_top_material) {
-            layerDrawable = new LayerDrawable(new Drawable[]{m4803c(context, R.drawable.abc_cab_background_internal_bg), m4803c(context, 2131165201)});
+            layerDrawable = new LayerDrawable(new Drawable[]{m4803c(context, R.drawable.abc_cab_background_internal_bg), m4803c(context, R.drawable.abc_cab_background_top_mtrl_alpha)});
         }
         if (layerDrawable == null) {
             return layerDrawable;
@@ -254,7 +254,7 @@ public final class C2457N {
                 if (C1235d.m2234b((int[]) c1235d.f4537d, i4)) {
                     mode4 = PorterDuff.Mode.MULTIPLY;
                 } else {
-                    if (i4 == 2131165227) {
+                    if (i4 == R.drawable.abc_list_divider_mtrl_alpha) {
                         iRound = Math.round(40.8f);
                         i5 = 16842800;
                     } else if (i4 != R.drawable.abc_dialog_material_background) {

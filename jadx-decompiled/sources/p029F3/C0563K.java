@@ -1,7 +1,5 @@
 package p029F3;
 
-import java.lang.reflect.InvocationTargetException;
-
 /* JADX INFO: renamed from: F3.K */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0563K extends AbstractRunnableC0564L {
@@ -15,7 +13,7 @@ public final class C0563K extends AbstractRunnableC0564L {
     }
 
     @Override // java.lang.Runnable
-    public final void run() throws IllegalAccessException, InvocationTargetException {
+    public final void run() {
         this.f2522k.run();
     }
 

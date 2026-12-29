@@ -4,7 +4,6 @@ import android.view.View;
 import androidx.lifecycle.EnumC1774n;
 import androidx.lifecycle.InterfaceC1781u;
 import androidx.lifecycle.InterfaceC1783w;
-import java.lang.reflect.InvocationTargetException;
 import java.util.ArrayList;
 import p029F3.AbstractC0624y;
 import p029F3.C0590g;
@@ -46,7 +45,7 @@ public final class C2922P0 implements InterfaceC1781u {
 
     @Override // androidx.lifecycle.InterfaceC1781u
     /* JADX INFO: renamed from: b */
-    public final void mo3574b(InterfaceC1783w interfaceC1783w, EnumC1774n enumC1774n) throws IllegalAccessException, InvocationTargetException {
+    public final void mo3574b(InterfaceC1783w interfaceC1783w, EnumC1774n enumC1774n) {
         boolean z4;
         int i4 = AbstractC2916M0.f9995a[enumC1774n.ordinal()];
         InterfaceC0588f interfaceC0588fM1279t = null;

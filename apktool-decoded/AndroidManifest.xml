@@ -1,4 +1,5 @@
-<?xml version="1.0" encoding="utf-8" standalone="no"?><manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="36" android:compileSdkVersionCodename="16" package="com.lightsourcelabs.droidlab.rea" platformBuildVersionCode="36" platformBuildVersionName="16">
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="36" android:compileSdkVersionCodename="16" package="com.lightsourcelabs.droidlab.rea" platformBuildVersionCode="36" platformBuildVersionName="16">
     <uses-feature android:name="android.hardware.telephony" android:required="false"/>
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
     <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM"/>
@@ -123,14 +124,14 @@
             </intent-filter>
         </receiver>
         <receiver android:enabled="true" android:exported="false" android:name="com.lightsourcelabs.droidlab.receiver.RestartReceiver"/>
-        <activity android:configChanges="density|fontScale|keyboard|keyboardHidden|layoutDirection|locale|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" android:exported="true" android:hardwareAccelerated="true" android:launchMode="singleTop" android:name="com.lightsourcelabs.droidlab.MainActivity" android:taskAffinity="" android:theme="@style/LaunchTheme" android:windowSoftInputMode="adjustResize">
+        <activity android:configChanges="locale|keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:exported="true" android:hardwareAccelerated="true" android:launchMode="singleTop" android:name="com.lightsourcelabs.droidlab.MainActivity" android:taskAffinity="" android:theme="@style/LaunchTheme" android:windowSoftInputMode="adjustResize">
             <meta-data android:name="io.flutter.embedding.android.NormalTheme" android:resource="@style/NormalTheme"/>
             <intent-filter>
                 <action android:name="android.intent.action.MAIN"/>
                 <category android:name="android.intent.category.LAUNCHER"/>
             </intent-filter>
         </activity>
-        <service android:enabled="true" android:exported="false" android:foregroundServiceType="" android:name="com.lightsourcelabs.droidlab.GestureDetectionService">
+        <service android:enabled="true" android:exported="false" android:foregroundServiceType="0x40000000" android:name="com.lightsourcelabs.droidlab.GestureDetectionService">
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="This foreground service continuously processes low-power accelerometer and gyroscope sensor telemetry using DSP filtering to reliably detect physical chassis double-tap gestures to launch user-customized shortcuts (such as the camera, assistant, flashlight, and app launches) in a highly energy-efficient background execution loop."/>
         </service>
         <service android:exported="true" android:label="@string/kinetic_glass_wallpaper_name" android:name="com.lightsourcelabs.droidlab.kineticglass.KineticGlassWallpaperService" android:permission="android.permission.BIND_WALLPAPER">
@@ -158,7 +159,7 @@
         <activity android:exported="false" android:launchMode="singleInstance" android:name="com.lightsourcelabs.droidlab.ambient.StandByActivity" android:screenOrientation="unspecified" android:showOnLockScreen="true" android:showWhenLocked="true" android:theme="@android:style/Theme.Black.NoTitleBar.Fullscreen" android:turnScreenOn="true"/>
         <activity android:excludeFromRecents="true" android:exported="false" android:launchMode="singleInstance" android:name="com.lightsourcelabs.droidlab.ambient.EdgeLightingActivity" android:showOnLockScreen="true" android:showWhenLocked="true" android:theme="@style/Theme.Translucent.LockScreen" android:turnScreenOn="true"/>
         <activity android:excludeFromRecents="true" android:exported="false" android:launchMode="singleInstance" android:name="com.lightsourcelabs.droidlab.ambient.SnapTextRefineActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar" android:windowSoftInputMode="adjustResize"/>
-        <activity android:allowEmbedded="true" android:configChanges="density|orientation|screenLayout|screenSize|smallestScreenSize" android:documentLaunchMode="always" android:excludeFromRecents="true" android:exported="false" android:launchMode="singleTop" android:name="com.lightsourcelabs.droidlab.ambient.AppBubbleHostActivity" android:resizeableActivity="true" android:showWhenLocked="true" android:taskAffinity="" android:theme="@style/Theme.DroidLab.BubbleHost" android:turnScreenOn="true"/>
+        <activity android:allowEmbedded="true" android:configChanges="orientation|screenLayout|screenSize|smallestScreenSize|density" android:documentLaunchMode="always" android:excludeFromRecents="true" android:exported="false" android:launchMode="singleTop" android:name="com.lightsourcelabs.droidlab.ambient.AppBubbleHostActivity" android:resizeableActivity="true" android:showWhenLocked="true" android:taskAffinity="" android:theme="@style/Theme.DroidLab.BubbleHost" android:turnScreenOn="true"/>
         <receiver android:enabled="true" android:exported="true" android:name="com.lightsourcelabs.droidlab.widget.HomescreenWidgetProvider">
             <intent-filter>
                 <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
@@ -171,7 +172,7 @@
                 <action android:name="android.appwidget.action.APPWIDGET_CONFIGURE"/>
             </intent-filter>
         </activity>
-        <activity android:configChanges="density|orientation|screenLayout|screenSize" android:excludeFromRecents="true" android:exported="true" android:launchMode="singleInstance" android:name="com.lightsourcelabs.droidlab.ActionShortcutActivity" android:noHistory="true" android:taskAffinity="" android:theme="@android:style/Theme.Translucent.NoTitleBar">
+        <activity android:configChanges="orientation|screenLayout|screenSize|density" android:excludeFromRecents="true" android:exported="true" android:launchMode="singleInstance" android:name="com.lightsourcelabs.droidlab.ActionShortcutActivity" android:noHistory="true" android:taskAffinity="" android:theme="@android:style/Theme.Translucent.NoTitleBar">
             <intent-filter>
                 <action android:name="android.intent.action.CREATE_SHORTCUT"/>
                 <category android:name="android.intent.category.DEFAULT"/>
@@ -240,7 +241,8 @@
                 <action android:name="com.lightsourcelabs.droidlab.ACTION_SCREEN_OFF_FX"/>
                 <category android:name="android.intent.category.DEFAULT"/>
             </intent-filter>
-        </activity-alias> This is used by the Flutter tool to generate GeneratedPluginRegistrant.java --&gt; <meta-data android:name="flutterEmbedding" android:value="2"/>
+        </activity-alias> This is used by the Flutter tool to generate GeneratedPluginRegistrant.java --&gt; 
+        <meta-data android:name="flutterEmbedding" android:value="2"/>
         <meta-data android:name="com.google.android.play.billingclient.version" android:value="8.0.0"/>
         <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" android:exported="false" android:name="com.android.billingclient.api.ProxyBillingActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
         <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" android:exported="false" android:name="com.android.billingclient.api.ProxyBillingActivityV2" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
@@ -273,9 +275,6 @@
         <service android:exported="false" android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService" android:permission="android.permission.BIND_JOB_SERVICE"/>
         <receiver android:exported="false" android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"/>
         <activity android:exported="false" android:name="com.pairip.licensecheck.LicenseActivity"/>
-        <meta-data android:name="com.android.stamp.source" android:value="https://play.google.com/store"/>
-        <meta-data android:name="com.android.stamp.type" android:value="STAMP_TYPE_DISTRIBUTION_APK"/>
-        <meta-data android:name="com.android.vending.derived.apk.id" android:value="3"/>
     </application>
     <uses-permission android:name="com.android.vending.CHECK_LICENSE"/>
 </manifest>

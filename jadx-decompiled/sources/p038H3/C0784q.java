@@ -1,6 +1,5 @@
 package p038H3;
 
-import java.lang.reflect.InvocationTargetException;
 import java.util.concurrent.CancellationException;
 import java.util.concurrent.atomic.AtomicReferenceFieldUpdater;
 import p029F3.AbstractC0578a;
@@ -28,14 +27,14 @@ public final class C0784q extends AbstractC0578a implements InterfaceC0785r, Int
 
     @Override // p029F3.C0587e0
     /* JADX INFO: renamed from: A */
-    public final void mo1137A(CancellationException cancellationException) throws IllegalAccessException, InvocationTargetException {
+    public final void mo1137A(CancellationException cancellationException) {
         this.f3169l.m1541f(cancellationException, true);
         m1164z(cancellationException);
     }
 
     @Override // p029F3.C0587e0, p029F3.InterfaceC0574W
     /* JADX INFO: renamed from: a */
-    public final void mo1112a(CancellationException cancellationException) throws IllegalAccessException, InvocationTargetException {
+    public final void mo1112a(CancellationException cancellationException) {
         Object obj = C0587e0.f2558i.get(this);
         if (obj instanceof C0606o) {
             return;

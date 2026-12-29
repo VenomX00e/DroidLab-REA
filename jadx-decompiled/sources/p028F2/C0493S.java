@@ -9,7 +9,6 @@ import android.graphics.drawable.Drawable;
 import android.graphics.drawable.Icon;
 import android.os.Bundle;
 import android.service.notification.StatusBarNotification;
-import java.lang.reflect.InvocationTargetException;
 import java.util.concurrent.ConcurrentHashMap;
 import p018D2.C0342q1;
 import p019D3.AbstractC0388i;
@@ -64,7 +63,7 @@ public final class C0493S {
     }
 
     /* JADX INFO: renamed from: a */
-    public static final void m1076a(Context context) throws IllegalAccessException, InvocationTargetException {
+    public static final void m1076a(Context context) {
         C0601l0 c0601l0 = f2307b;
         if (c0601l0 != null) {
             c0601l0.mo1112a(null);

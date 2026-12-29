@@ -88,7 +88,7 @@ public class C0587e0 implements InterfaceC0574W, InterfaceC0599k0 {
     }
 
     /* JADX INFO: renamed from: A */
-    public void mo1137A(CancellationException cancellationException) throws IllegalAccessException, InvocationTargetException {
+    public void mo1137A(CancellationException cancellationException) {
         m1164z(cancellationException);
     }
 
@@ -506,7 +506,7 @@ public class C0587e0 implements InterfaceC0574W, InterfaceC0599k0 {
 
     @Override // p029F3.InterfaceC0574W
     /* JADX INFO: renamed from: a */
-    public void mo1112a(CancellationException cancellationException) throws IllegalAccessException, InvocationTargetException {
+    public void mo1112a(CancellationException cancellationException) {
         if (cancellationException == null) {
             cancellationException = new C0575X(mo1121C(), null, this);
         }
@@ -833,9 +833,19 @@ public class C0587e0 implements InterfaceC0574W, InterfaceC0599k0 {
     /* JADX WARN: Code duplicated, block: B:96:0x0047 A[SYNTHETIC] */
     /* JADX WARN: Code duplicated, block: B:97:0x0047 A[SYNTHETIC] */
     /* JADX WARN: Code duplicated, block: B:98:? A[LOOP:2: B:56:0x00ba->B:98:?, LOOP_END, SYNTHETIC] */
+    /* JADX WARN: Failed to analyze thrown exceptions
+    java.util.ConcurrentModificationException
+    	at java.base/java.util.ArrayList$Itr.checkForComodification(ArrayList.java:1095)
+    	at java.base/java.util.ArrayList$Itr.next(ArrayList.java:1049)
+    	at jadx.core.dex.visitors.MethodThrowsVisitor.processInstructions(MethodThrowsVisitor.java:117)
+    	at jadx.core.dex.visitors.MethodThrowsVisitor.visit(MethodThrowsVisitor.java:68)
+    	at jadx.core.dex.visitors.MethodThrowsVisitor.checkInsn(MethodThrowsVisitor.java:178)
+    	at jadx.core.dex.visitors.MethodThrowsVisitor.processInstructions(MethodThrowsVisitor.java:131)
+    	at jadx.core.dex.visitors.MethodThrowsVisitor.visit(MethodThrowsVisitor.java:68)
+     */
     /* JADX WARN: Instruction removed from duplicated block: B:20:0x0045, please report this as an issue */
     /* JADX INFO: renamed from: z */
-    public final boolean m1164z(Object obj) throws IllegalAccessException, InvocationTargetException {
+    public final boolean m1164z(Object obj) {
         Throwable thM1141F;
         AtomicReferenceFieldUpdater atomicReferenceFieldUpdater;
         Object obj2;

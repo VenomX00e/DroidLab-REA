@@ -144,7 +144,7 @@ public final class C1235d implements InterfaceC1444b {
             Object obj = AbstractC2135a.f7394a;
             return context.getColorStateList(R.color.abc_tint_edittext);
         }
-        if (i4 == 2131165254) {
+        if (i4 == R.drawable.abc_switch_track_mtrl_alpha) {
             Object obj2 = AbstractC2135a.f7394a;
             return context.getColorStateList(R.color.abc_tint_switch_track);
         }
@@ -179,7 +179,7 @@ public final class C1235d implements InterfaceC1444b {
         if (i4 == R.drawable.abc_btn_colored_material) {
             return m2235d(context, AbstractC2480f0.m4813b(context, R.attr.colorAccent));
         }
-        if (i4 == 2131165251 || i4 == R.drawable.abc_spinner_textfield_background_material) {
+        if (i4 == R.drawable.abc_spinner_mtrl_am_alpha || i4 == R.drawable.abc_spinner_textfield_background_material) {
             Object obj3 = AbstractC2135a.f7394a;
             return context.getColorStateList(R.color.abc_tint_spinner);
         }

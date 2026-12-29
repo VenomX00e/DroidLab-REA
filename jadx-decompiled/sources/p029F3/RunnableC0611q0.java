@@ -1,6 +1,5 @@
 package p029F3;
 
-import java.lang.reflect.InvocationTargetException;
 import p053K3.C0997q;
 import p171m3.InterfaceC2547h;
 import p216w3.AbstractC3284h;
@@ -27,7 +26,7 @@ public final class RunnableC0611q0 extends C0997q implements Runnable {
     }
 
     @Override // java.lang.Runnable
-    public final void run() throws IllegalAccessException, InvocationTargetException {
+    public final void run() {
         AbstractC0624y.m1207j(this.f2541k);
         m1164z(new C0609p0("Timed out waiting for " + this.f2584m + " ms", this));
     }

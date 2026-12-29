@@ -3,6 +3,7 @@ package p072P0;
 import android.app.PendingIntent;
 import android.os.Bundle;
 import androidx.core.graphics.drawable.IconCompat;
+import com.lightsourcelabs.droidlab.R;
 import p092U0.AbstractC1405b;
 
 /* JADX INFO: renamed from: P0.e */
@@ -31,7 +32,7 @@ public final class C1209e {
     public final PendingIntent f4469g;
 
     public C1209e(String str, PendingIntent pendingIntent) {
-        IconCompat iconCompatM3305a = IconCompat.m3305a(2131165280, "");
+        IconCompat iconCompatM3305a = IconCompat.m3305a(R.drawable.common_full_open_on_phone, "");
         Bundle bundle = new Bundle();
         this.f4466d = true;
         this.f4464b = iconCompatM3305a;

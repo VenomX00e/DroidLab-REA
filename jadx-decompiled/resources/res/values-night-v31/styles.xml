@@ -6,7 +6,7 @@
         <item name="android:windowLayoutInDisplayCutoutMode">1</item>
         <item name="android:forceDarkAllowed">false</item>
         <item name="android:windowSplashScreenBackground">#000011</item>
-        <item name="android:windowSplashScreenAnimatedIcon">?unknown_ref: 7f070056</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/android12splash</item>
     </style>
     <style name="NormalTheme" parent="@android:style/Theme.Black.NoTitleBar">
         <item name="android:windowBackground">?android:attr/colorBackground</item>

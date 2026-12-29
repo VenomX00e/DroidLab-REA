@@ -1,7 +1,6 @@
 package p035H;
 
 import android.util.Log;
-import java.lang.reflect.InvocationTargetException;
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.Iterator;
@@ -412,7 +411,7 @@ public final class C0662E0 extends AbstractC0747t {
     }
 
     /* JADX INFO: renamed from: s */
-    public final void m1278s() throws IllegalAccessException, InvocationTargetException {
+    public final void m1278s() {
         synchronized (this.f2755b) {
             if (((EnumC0754w0) this.f2771r.getValue()).compareTo(EnumC0754w0.f3079m) >= 0) {
                 C0870Q c0870q = this.f2771r;

@@ -6,7 +6,6 @@ import android.view.View;
 import android.view.Window;
 import android.view.WindowManager;
 import java.lang.ref.WeakReference;
-import java.lang.reflect.InvocationTargetException;
 import p035H.C0662E0;
 import p216w3.AbstractC3284h;
 
@@ -51,7 +50,7 @@ public final class ViewOnAttachStateChangeListenerC1024j implements View.OnAttac
     }
 
     @Override // android.view.View.OnAttachStateChangeListener
-    public final void onViewDetachedFromWindow(View view) throws IllegalAccessException, InvocationTargetException {
+    public final void onViewDetachedFromWindow(View view) {
         switch (this.f3850i) {
             case 0:
                 AbstractC3284h.m5898e(view, "view");

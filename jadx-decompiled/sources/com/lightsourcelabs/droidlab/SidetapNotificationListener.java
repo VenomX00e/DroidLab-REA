@@ -20,7 +20,6 @@ import android.util.Base64;
 import android.util.Log;
 import java.io.ByteArrayInputStream;
 import java.io.ObjectInputStream;
-import java.lang.reflect.InvocationTargetException;
 import java.util.ArrayList;
 import java.util.Collection;
 import java.util.Iterator;
@@ -365,7 +364,7 @@ public final class SidetapNotificationListener extends NotificationListenerServi
     }
 
     @Override // android.service.notification.NotificationListenerService
-    public final void onListenerDisconnected() throws IllegalAccessException, InvocationTargetException {
+    public final void onListenerDisconnected() {
         C0983c c0983c = C0493S.f2306a;
         C0601l0 c0601l0 = C0493S.f2307b;
         if (c0601l0 != null) {

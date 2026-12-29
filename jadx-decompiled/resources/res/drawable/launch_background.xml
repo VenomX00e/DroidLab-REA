@@ -8,6 +8,6 @@
     <item>
         <bitmap
             android:gravity="center"
-            android:src="0x7f0700b7"/>
+            android:src="@drawable/splash"/>
     </item>
 </layer-list>
