@@ -43,8 +43,7 @@ jobs:
           BUILD_TOOLS=$(ls -1d "$ANDROID_HOME"/build-tools/* | sort -V | tail -n 1)
           echo "Using build-tools: $BUILD_TOOLS"
           "$BUILD_TOOLS/zipalign" -p -f 4 dist/DroidLab-unsigned.apk dist/DroidLab-aligned.apk
-          keytool -genkeypair -v -keystore /tmp/debug.keystore -storepass android -alias androiddebugkey -keypass android -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=Android Debug,O=Android,C=US"
-          "$BUILD_TOOLS/apksigner" sign --ks /tmp/debug.keystore --ks-pass pass:android --ks-key-alias androiddebugkey --key-pass pass:android --out dist/DroidLab-debug-signed.apk dist/DroidLab-aligned.apk
+          "$BUILD_TOOLS/apksigner" sign --ks .github/debug.keystore --ks-pass pass:android --ks-key-alias androiddebugkey --key-pass pass:android --out dist/DroidLab-debug-signed.apk dist/DroidLab-aligned.apk
           "$BUILD_TOOLS/apksigner" verify dist/DroidLab-debug-signed.apk
 
       - name: Upload Signed APK artifact
