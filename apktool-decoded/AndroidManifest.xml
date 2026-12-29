@@ -103,7 +103,7 @@
     </queries>
     <permission android:name="com.lightsourcelabs.droidlab.rea.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" android:protectionLevel="signature"/>
     <uses-permission android:name="com.lightsourcelabs.droidlab.rea.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"/>
-    <application android:appComponentFactory="androidx.core.app.CoreComponentFactory" android:extractNativeLibs="false" android:icon="@mipmap/launcher_icon" android:label="DroidLab" android:name="com.pairip.application.Application" android:usesCleartextTraffic="true">
+    <application android:appComponentFactory="androidx.core.app.CoreComponentFactory" android:extractNativeLibs="false" android:icon="@mipmap/launcher_icon" android:label="DroidLab REA" android:name="com.pairip.application.Application" android:usesCleartextTraffic="true">
         <receiver android:enabled="true" android:exported="true" android:name="com.lightsourcelabs.droidlab.receiver.BootReceiver">
             <intent-filter>
                 <action android:name="android.intent.action.BOOT_COMPLETED"/>
