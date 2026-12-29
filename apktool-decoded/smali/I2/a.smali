@@ -11,103 +11,19 @@
 .end method
 
 .method public static a(Landroid/content/Context;)Z
-    .locals 2
+    .locals 0
 
-    const-string v0, "context"
-
-    invoke-static {p0, v0}, Lw3/h;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    const-string v0, "FlutterSharedPreferences"
-
-    const/4 v1, 0x0
-
-    invoke-virtual {p0, v0, v1}, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
-
-    move-result-object p0
-
-    const-string v0, "flutter.droidlab_is_premium"
-
-    invoke-interface {p0, v0, v1}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
-
-    move-result v0
-
-    if-nez v0, :cond_1
-
-    const-string v0, "droidlab_is_premium"
-
-    invoke-interface {p0, v0, v1}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
-
-    move-result p0
-
-    if-eqz p0, :cond_0
-
-    goto :goto_0
-
-    :cond_0
-    return v1
-
-    :cond_1
-    :goto_0
     const/4 p0, 0x1
 
     return p0
 .end method
 
 .method public static b(Landroid/content/Context;)Z
-    .locals 6
+    .locals 0
 
-    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
-
-    move-result-wide v0
-
-    const-string v2, "context"
-
-    invoke-static {p0, v2}, Lw3/h;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    const-string v2, "droidlab_prefs"
-
-    const/4 v3, 0x0
-
-    invoke-virtual {p0, v2, v3}, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
-
-    move-result-object v2
-
-    invoke-static {p0}, LI2/a;->a(Landroid/content/Context;)Z
-
-    move-result v4
-
-    if-eqz v4, :cond_0
-
-    goto :goto_0
-
-    :cond_0
-    const-string v4, "is_trial_expired"
-
-    invoke-interface {v2, v4, v3}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
-
-    move-result v2
-
-    if-eqz v2, :cond_1
-
-    goto :goto_1
-
-    :cond_1
-    invoke-static {p0}, LI2/a;->c(Landroid/content/Context;)J
-
-    move-result-wide v4
-
-    cmp-long p0, v0, v4
-
-    if-gtz p0, :cond_2
-
-    :goto_0
     const/4 p0, 0x1
 
     return p0
-
-    :cond_2
-    :goto_1
-    return v3
 .end method
 
 .method public static c(Landroid/content/Context;)J

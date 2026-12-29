@@ -42,27 +42,6 @@
     invoke-static {v0, v2, v1}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
 
     :goto_0
-    :try_start_1
-    iget-object v1, p0, LP2/c;->d:LO1/M;
-
-    new-instance v2, Le3/h;
-
-    invoke-direct {v2}, Le3/h;-><init>()V
-
-    invoke-virtual {v1, v2}, LO1/M;->a(LV2/b;)V
-    :try_end_1
-    .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_1
-
-    goto :goto_1
-
-    :catch_1
-    move-exception v1
-
-    const-string v2, "Error registering plugin in_app_purchase_android, io.flutter.plugins.inapppurchase.InAppPurchasePlugin"
-
-    invoke-static {v0, v2, v1}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
-
-    :goto_1
     :try_start_2
     iget-object v1, p0, LP2/c;->d:LO1/M;
 

@@ -44,12 +44,6 @@
         <intent>
             <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
         </intent>
-        <intent>
-            <action android:name="com.android.vending.billing.InAppBillingService.BIND"/>
-        </intent>
-        <intent>
-            <action android:name="com.google.android.apps.play.billingtestcompanion.BillingOverrideService.BIND"/>
-        </intent>
     </queries>
     <queries>
         <package android:name="com.lightsourcelabs.calmscreen"/>
@@ -107,7 +101,6 @@
             <action android:name="com.actionlauncher.THEME"/>
         </intent>
     </queries>
-    <uses-permission android:name="com.android.vending.BILLING"/>
     <permission android:name="com.lightsourcelabs.droidlab.rea.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" android:protectionLevel="signature"/>
     <uses-permission android:name="com.lightsourcelabs.droidlab.rea.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"/>
     <application android:appComponentFactory="androidx.core.app.CoreComponentFactory" android:extractNativeLibs="false" android:icon="@mipmap/launcher_icon" android:label="DroidLab" android:name="com.pairip.application.Application" android:usesCleartextTraffic="true">
@@ -243,9 +236,6 @@
             </intent-filter>
         </activity-alias> This is used by the Flutter tool to generate GeneratedPluginRegistrant.java --&gt; 
         <meta-data android:name="flutterEmbedding" android:value="2"/>
-        <meta-data android:name="com.google.android.play.billingclient.version" android:value="8.0.0"/>
-        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" android:exported="false" android:name="com.android.billingclient.api.ProxyBillingActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
-        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" android:exported="false" android:name="com.android.billingclient.api.ProxyBillingActivityV2" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
         <activity android:exported="false" android:name="com.google.android.gms.common.api.GoogleApiActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
         <meta-data android:name="com.google.android.gms.version" android:value="@integer/google_play_services_version"/>
         <provider android:authorities="com.lightsourcelabs.droidlab.rea.androidx-startup" android:exported="false" android:name="androidx.startup.InitializationProvider">
